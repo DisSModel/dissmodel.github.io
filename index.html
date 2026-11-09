@@ -500,6 +500,14 @@
     .docs-note { margin-top: 1.5rem; font-size: .85rem; color: var(--muted); }
     .docs-note a { color: var(--blue-mid); }
 
+    /* ── LIVE DEMOS SECTION ── */
+    #demos { background: #fff; border-top: 1px solid var(--border); padding-top: 80px; padding-bottom: 80px; }
+    .demo-card .doc-role { color: var(--green); }
+    .demo-card:hover { border-color: var(--green); }
+    .demo-card .doc-go { color: var(--green); }
+    .demo-card .demo-models { font-size: .82rem; color: var(--muted); }
+    .demo-card .demo-models strong { color: var(--blue-dark); font-weight: 600; }
+
     @media (max-width: 768px) {
       nav { padding: 0 1.25rem; }
       .nav-links > li:not(.nav-docs) { display: none; }
@@ -524,6 +532,7 @@
     DisSModel
   </a>
   <ul class="nav-links">
+    <li><a href="#demos">Live demos</a></li>
     <li><a href="#ecosystem">Ecosystem</a></li>
     <li><a href="#repos">Repositories</a></li>
     <li><a href="repository-map.html">Repository map</a></li>
@@ -566,6 +575,7 @@
 
   <div class="hero-actions">
     <a href="#documentation" class="btn btn-primary">📖 Documentation</a>
+    <a href="#demos" class="btn btn-secondary">🎮 Live demos</a>
     <a href="https://lambdageo.github.io/geospatial-modeling-python/" class="btn btn-secondary">📚 Book (in progress)</a>
     <a href="https://github.com/DisSModel" class="btn btn-secondary">💻 GitHub Organization</a>
   </div>
@@ -612,6 +622,39 @@
       </a>
     </div>
     <p class="docs-note">Extensions and the other repositories are listed <a href="#repos">below</a>. For a guided introduction, see the <a href="https://lambdageo.github.io/geospatial-modeling-python/">book</a>.</p>
+  </div>
+</section>
+
+<!-- ── LIVE DEMOS ── -->
+<section id="demos">
+  <div class="container">
+    <p class="section-label">Live demos</p>
+    <h2 class="section-title">Try the model collections in your browser</h2>
+    <p class="section-desc">Three demos hosted on Hugging Face Spaces, one per paradigm. Nothing to install: pick a model, change the parameters and watch the simulation run.</p>
+    <div class="docs-grid">
+      <a class="doc-card demo-card" href="https://huggingface.co/spaces/profsergiocosta/dissmodel-ca-demo" target="_blank" rel="noopener">
+        <span class="doc-role">Cellular automata</span>
+        <span class="doc-name">dissmodel-ca-demo</span>
+        <p>Cellular automata ported from TerraME and checked against its outputs, such as the Game of Life and forest fire.</p>
+        <span class="demo-models">Package: <strong>dissmodel-ca</strong></span>
+        <span class="doc-go">Open the demo →</span>
+      </a>
+      <a class="doc-card demo-card" href="https://huggingface.co/spaces/profsergiocosta/dissmodel-sysdyn-demo" target="_blank" rel="noopener">
+        <span class="doc-role">System dynamics</span>
+        <span class="doc-name">dissmodel-sysdyn-demo</span>
+        <p>Stock and flow models such as the bathtub, SIR epidemic and predator–prey, with the same results as TerraME.</p>
+        <span class="demo-models">Package: <strong>dissmodel-sysdyn</strong></span>
+        <span class="doc-go">Open the demo →</span>
+      </a>
+      <a class="doc-card demo-card" href="https://huggingface.co/spaces/profsergiocosta/dissmodel-abm-demo" target="_blank" rel="noopener">
+        <span class="doc-role">Agent-based modeling</span>
+        <span class="doc-name">dissmodel-abm-demo</span>
+        <p>Agents on a cellular space, with Schelling segregation and other models ported from TerraME.</p>
+        <span class="demo-models">Package: <strong>dissmodel-abm</strong></span>
+        <span class="doc-go">Open the demo →</span>
+      </a>
+    </div>
+    <p class="docs-note">Free Hugging Face Spaces sleep when idle, so the first load can take a minute or two.</p>
   </div>
 </section>
 
